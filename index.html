@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Dona Almoqhim - CV</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/JavaScript" src="script.js"></script>
+</head>
+<body id="top">
+
+    <noscript>
+        <p class="warning">Please enable JavaScript to use the buttons on this page.</p>
+    </noscript>
+
+    <header>
+        <h1>Dona Almoqhim</h1>
+        <p>Computer Science Student</p>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Riyadh, Saudi Arabia</p>
+            <p>
+               Third year computer science student at Shaqra University with an interest in programming, artificial intelligenc, and software development.
+               Passionate about developing technical skills and building innovative teachnology solutions.
+            </p>
+           
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <article>
+                <h3>Bachelor of Computer Science</h3>
+                <p class="info">Shaqra University | 2024 - Present</p>
+                <p>GPA: 4.41 / 5.00</p>
+            </article>
+
+            <article>
+                <h3>High School Diploma</h3>
+                <p class="info">Second Secondary School | 2024</p>
+            </article>
+
+            <h3>Courses I Studied</h3>
+            <table>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Course Code</th>
+                    <th>Topics Covered</th>
+                </tr>
+                <tr>
+                    <td>Machine Learning</td>
+                    <td>CSC 418</td>
+                    <td>Machine Learning Models and Data Analysis</td>
+                </tr>
+                <tr>
+                    <td>Web Applications Development</td>
+                    <td>CSC 3302</td>
+                    <td>HTML, CSS and JavaScript</td>
+                </tr>
+                <tr>
+                    <td>Computer Architecture & Organization</td>
+                    <td>CNE 401</td>
+                    <td>MIPS Assembly and Computer Architecture</td>
+                </tr>
+                <tr>
+                    <td>Database management system</td>
+                    <td>CIS 2303</td>
+                    <td>SQL, Database Design, ERD and Query Optimization</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <div class="column">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>SQL</li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Teamwork</li>
+                    <li>Communication</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <h3>Languages</h3>
+                <ul>
+                    <li>Arabic (Native)</li>
+                    <li>English (Good)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Student Performance Predictor</h3>
+                <p class="info">Machine Learning </p>
+                <p>Developed a machine learning system to predict student performance and provide recomendations for improvement.</p>
+                <input type="button" value="View Details" 
+                       onclick="showDetails('project1', this);"/>
+                       <p id="project1" style="display: none;">
+                    Technologies: Python, Machine Learning and Data Analysis.
+                </p>
+            </article>
+
+            <article>
+                <h3>CyberGuard - Cybersecurity Incident Management System</h3>
+                <p class="info">Database management system </p>
+                <p>Collaborated on developing a mysql database system for managing cybersecurity incidents, tracking status changes, and analyzing security data</p>
+                <input type="button" value="View Details"
+                       onclick="showDetails('project2', this);"/>
+                <p id="project2" style="display: none;" >
+                    Technologies: Mysql, SQL, ERD, Triggers and transactions.
+                </p>
+            </article>
+            <article>
+                <h3>Merge Sort vs. Quick Sort</h3>
+                <p class="info">Design and Analysis of Algorithms </p>
+                <p>Implemented and compared two sorting algorithms using Java.</p>
+                <input type="button" value="View Details"
+                 onclick="showDetails('project3', this);" />
+                 
+                <p id="project3" style="display: none;">
+                 Technologies: Java, Alqorithm Analysis and Performance Testing.
+    </p>
+</article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <div class="column-left">
+                <p>Email: <a href="mailto:dona_mq@icloud.com">dona_mq@icloud.com</a></p>
+                <p>Phone: <a href="tel:+966502268244">+966 502268244</a></p>
+                <p>GitHub: <a href="https://github.com/your-username">My GitHub Page</a></p>
+            </div>
+
+            <div class="column-right">
+                <form action="mailto:dona_mq@icloud.com" method="post"
+                onsubmit="return validateForm();">
+                    <fieldset>
+                        <legend>Send Me a Message</legend>
+
+                        <label for="name">Name:</label><br />
+                        <input type="text" id="name" name="name" /><br />
+
+                        <label for="reason">Reason:</label><br />
+                        <select id="reason" name="reason">
+                            <option>Job Opportunity</option>
+                            <option>Internship</option>
+                            <option>Other</option>
+                        </select><br />
+
+                        <label for="message">Message:</label><br />
+                        <textarea id="message" name="message" rows="5"></textarea><br />
+
+                        <input type="submit" value="Send" />
+                        <input type="reset" value="Clear" />
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="clear">
+        <p>Copyright &copy; 2026 Dona</p>
+    </footer>
+
+    <a href="#top" id="top-link">Back to Top</a>
+
+</body>
+</html>
